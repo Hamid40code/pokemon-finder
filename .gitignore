@@ -5,7 +5,6 @@
 
 # Next.js
 /.next/
-/out/
 
 # local environment files
 .env
@@ -25,3 +24,9 @@ Thumbs.db
 
 # TypeScript build cache
 *.tsbuildinfo
+
+# coverage
+/coverage/
+
+# deployment
+.vercel/
